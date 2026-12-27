@@ -1,34 +1,21 @@
-# DataRoute — Unified Public Data API & MCP Gateway
+# DataRoute
 
-One API key (`DATAROUTE_API_KEY`) to route across public social, domain intelligence, web capture, and search data via REST (`/v1/*`) and Streamable HTTP MCP (`/mcp`).
+**Unified public data API gateway and single-endpoint Streamable HTTP MCP hub.** One Bearer API key (`DATAROUTE_API_KEY`) and one non-expiring USD balance cover 20 live public data routes across Social, Sites, Web Capture, and Search — with HTTP 200-only schema-validated billing.
 
-> Product source code stays private. This GitHub organization hosts public specifications, OpenAPI contracts, machine-readable discovery artifacts, and developer documentation.
+- 🌐 Website & Console: [dataroute.dev](https://dataroute.dev) · [Pricing](https://dataroute.dev/pricing) · [MCP Hub](https://dataroute.dev/mcp-docs) · [Playground](https://dataroute.dev/playground) · [About](https://dataroute.dev/about)
+- 📚 Public Docs & Machine-Readable Specs: [dataroute-dev/docs](https://github.com/dataroute-dev/docs) · [OpenAPI 3.1](https://dataroute.dev/openapi.json) · [llms.txt](https://dataroute.dev/llms.txt) · [llms-full.txt](https://dataroute.dev/llms-full.txt) · [Live Catalog](https://dataroute.dev/v1/catalog)
+- 🔌 MCP & Agent Skills: [dataroute-dev/dataroute-mcp](https://github.com/dataroute-dev/dataroute-mcp) · Hosted Endpoint: `https://dataroute.dev/mcp` (4 profiles: flagship, pillar-scoped, route-scoped, discovery)
+- 📦 Official SDKs (MIT): [Go (`dataroute-go`)](https://github.com/dataroute-dev/dataroute-go) · [Python (`dataroute-python`)](https://github.com/dataroute-dev/dataroute-python) · [TypeScript / JS (`dataroute-js`)](https://github.com/dataroute-dev/dataroute-js)
 
-## Highlights
+## Live Coverage (20 V1 Routes)
 
-- **Unified REST API (`/v1/*`):** Normalized JSON envelope (`ok`, `request_id`, `route`, `data`, `provenance`, `billing`) covering Social (X, Reddit, YouTube), Sites (domain DNS/TLS/RDAP profile & authority ranks), Web Capture (URL-to-Markdown, screenshots, bounded dossiers), and Search autocomplete, plus free `/v1/catalog`, `/v1/account`, and `/v1/requests/{id}` endpoints and authenticated `/v1/web/artifacts/{sha256}` downloads.
-- **Streamable HTTP MCP (`/mcp`):** JSON-RPC 2.0 at `https://dataroute.dev/mcp` with 4 mount profiles:
-  - Default flagship: `https://dataroute.dev/mcp`
-  - Pillar filter: `https://dataroute.dev/mcp?pillars=social,web` (`social`, `sites`, `web`, `search`)
-  - Explicit routes: `https://dataroute.dev/mcp?routes=<id1>,<id2>` (up to 20 live routes)
-  - Discovery mode: `https://dataroute.dev/mcp?profile=discover` (`catalog_search`, `catalog_describe`, `route_call`, `account_balance`)
-- **Schema-Validated HTTP 200-Only Billing:** Non-expiring face-value prepaid USD credit packs (`$10 / $25 / $50 / $100 / $250`, `$1.00` paid = `$1.00` balance). Only schema-validated HTTP 200 responses deduct micro-USD credits; all 4xx/5xx or schema validation failures settle at `$0.00`. Supports `Idempotency-Key` replay protection and `X-Freshness-Mode` cache controls (`prefer_cache`, `refresh`, `cache_only`).
+- **Social (12):** X / Twitter (tweet, user, timeline, following, search), Reddit (subreddit listings & search, post detail + nested comment tree), YouTube (video metadata + transcript, channel uploads), TikTok (profile, video), Instagram (profile).
+- **Sites (2):** Domain DNS / TLS / RDAP infrastructure profile (`site_profile`) and Tranco & Majestic authority ranks (`site_ranks`).
+- **Web Capture (4):** Page-to-Markdown (`web_to_markdown`), desktop/mobile screenshot (`web_screenshot`), 4-page site dossier (`web_site_dossier`), and schema-guided JSON extraction (`web_extract`).
+- **Search (2):** Regional autocomplete suggestions (`search_suggest`) and Google organic SERP (`search_serp`).
 
-## Explore
-
-- **Official Site & Console:** [https://dataroute.dev](https://dataroute.dev)
-- **Pricing & Credit Packs:** [https://dataroute.dev/pricing](https://dataroute.dev/pricing)
-- **MCP Hub & Client Setup:** [https://dataroute.dev/mcp-docs](https://dataroute.dev/mcp-docs)
-- **Interactive Playground:** [https://dataroute.dev/playground](https://dataroute.dev/playground)
-- **About & Policies:** [https://dataroute.dev/about](https://dataroute.dev/about)
-- **OpenAPI 3.1.0 Spec:** [https://dataroute.dev/openapi.json](https://dataroute.dev/openapi.json)
-- **LLM Index (`llms.txt`):** [https://dataroute.dev/llms.txt](https://dataroute.dev/llms.txt)
-- **Extended Reference (`llms-full.txt`):** [https://dataroute.dev/llms-full.txt](https://dataroute.dev/llms-full.txt)
-- **Live JSON Catalog:** [https://dataroute.dev/v1/catalog](https://dataroute.dev/v1/catalog)
-- **Public Specs Repository:** [https://github.com/dataroute-dev/docs](https://github.com/dataroute-dev/docs)
-
-## Scope & Contact
-
-DataRoute serves strictly publicly accessible internet data across Social, Sites, Web Capture, and Search.
+**DataRoute 是面向开发者与 AI Agent 的统一公开数据 API 网关与托管 MCP 枢纽，一把 API Key 覆盖社交、站点情报、网页采集与搜索共 20 条线上公开数据路由，按通过结构校验的 HTTP 200 响应计费，失败请求 $0.00，美元点数永不过期。**
 
 Support: `support@dataroute.dev` · Security: `security@dataroute.dev`
+
+<sub>The DataRoute product source is not open source. This organization hosts public specifications, documentation, MCP tooling, and official client SDKs.</sub>
