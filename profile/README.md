@@ -4,8 +4,9 @@
 
 - 🌐 Website & Console: [dataroute.dev](https://dataroute.dev) · [Pricing](https://dataroute.dev/pricing) · [MCP Hub](https://dataroute.dev/mcp-docs) · [Playground](https://dataroute.dev/playground) · [About](https://dataroute.dev/about)
 - 📚 Public Docs & Machine-Readable Specs: [dataroute-dev/docs](https://github.com/dataroute-dev/docs) · [OpenAPI 3.1](https://dataroute.dev/openapi.json) · [llms.txt](https://dataroute.dev/llms.txt) · [llms-full.txt](https://dataroute.dev/llms-full.txt) · [Live Catalog](https://dataroute.dev/v1/catalog)
-- 🔌 MCP & Agent Skills: [dataroute-dev/dataroute-mcp](https://github.com/dataroute-dev/dataroute-mcp) · Hosted Endpoint: `https://dataroute.dev/mcp` (4 profiles: flagship, pillar-scoped, route-scoped, discovery)
-- 📦 Official SDKs (MIT): [Go (`dataroute-go`)](https://github.com/dataroute-dev/dataroute-go) · [Python (`dataroute-python`)](https://github.com/dataroute-dev/dataroute-python) · [TypeScript / JS (`dataroute-js`)](https://github.com/dataroute-dev/dataroute-js)
+- 🔌 MCP & Registry Listings: [dataroute-dev/dataroute-mcp](https://github.com/dataroute-dev/dataroute-mcp) · Official MCP Registry (`io.github.dataroute-dev/dataroute-mcp@0.1.0`) · [Glama Connector](https://glama.ai/mcp/connectors/io.github.dataroute-dev/dataroute-mcp) · Hosted Endpoint: `https://dataroute.dev/mcp` (4 profiles: flagship, pillar-scoped, route-scoped, discovery)
+- 🧩 Automation & Marketplace: [n8n Community Node (`n8n-nodes-dataroute`)](https://github.com/dataroute-dev/n8n-nodes-dataroute) · [RapidAPI Hub](https://rapidapi.com/qizhengjiang/api/dataroute-public-data-api)
+- 📦 Official SDKs (MIT): [Go (`dataroute-go`)](https://github.com/dataroute-dev/dataroute-go) ([pkg.go.dev](https://pkg.go.dev/github.com/dataroute-dev/dataroute-go@v0.1.0)) · [Python (`dataroute-python`)](https://github.com/dataroute-dev/dataroute-python) · [TypeScript / JS (`dataroute-js`)](https://github.com/dataroute-dev/dataroute-js)
 
 ## Live Coverage (20 V1 Routes)
 
@@ -18,4 +19,4 @@
 
 Support: `support@dataroute.dev` · Security: `security@dataroute.dev`
 
-<sub>The DataRoute product source is not open source. This organization hosts public specifications, documentation, MCP tooling, and official client SDKs.</sub>
+<sub>The DataRoute product source is closed. This organization hosts public specifications, documentation, MCP tooling, workflow integrations, and official client SDKs.</sub>
